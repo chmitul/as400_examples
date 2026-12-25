@@ -1,0 +1,34 @@
+     A*%%TS  SD  20261029  041600  MICHAWDA    REL-V7R4M0  5770-WDS
+     A*%%EC
+     A                                      DSPSIZ(24 80 *DS3)
+     A          R HEADR
+     A*%%TS  SD  20261029  040737  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                  1 28'Teacher List Manual Scroll'
+     A                                      COLOR(RED)
+     A                                  1 67'Date:'
+     A                                  1 73DATE
+     A                                      EDTCDE(Y)
+     A                                  2 67'Time:'
+     A                                  2 73TIME
+     A          R DATAR
+     A*%%TS  SD  20261029  041600  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      CA03(03 'EXIT')
+     A                                      CA04(04 'NEXT RECORD')
+     A                                      CA05(05 'PREVIOUS RECORD')
+     A                                      OVERLAY
+     A                                  9  8'Teacher id . . . . . :'
+     A            DID            2S 0O  9 32
+     A                                 11  8'Teacher'
+     A                                 11 16'Name'
+     A                                 11 21'.'
+     A                                 11 23'.'
+     A                                 11 25'.'
+     A                                 11 27'.'
+     A                                 11 29':'
+     A            DNAME         25A  O 11 32
+     A          R FOOTR
+     A*%%TS  SD  20261029  041600  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A                                 22  3'F3-Exit   F4-Next   F5-Previous'
+     A                                      COLOR(BLU)
+     A            DMSG          65A  O 23  3

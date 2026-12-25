@@ -1,0 +1,12 @@
+--  *****************************************************************
+--
+--TAG-NAMEFORMAT:
+--*SQL
+
+--
+--TAG-SQLINDEX:
+CREATE INDEX STUMSTSM01
+  ON STUMSTSM(SMSTUID) ;
+
+LABEL ON INDEX STUMSTSM01
+  IS 'K SMSTUID';

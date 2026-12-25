@@ -1,0 +1,39 @@
+     A*%%TS  SD  20261104  072420  MICHAWDA    REL-V7R4M0  5770-WDS
+     A*%%EC
+     A                                      DSPSIZ(24 80 *DS3)
+     A                                      CA03(03 'Exit')
+     A                                      CF07(07 'Process')
+     A          R HEADR
+     A*%%TS  SD  20261104  054725  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A                                  1 15'TEACHER SELECTION - OPTIONS'
+     A                                      COLOR(WHT)
+     A                                      DSPATR(HI)
+     A                                  1 67'Date:'
+     A                                  1 73DATE
+     A                                      EDTCDE(Y)
+     A          R FOOTR
+     A*%%TS  SD  20261104  054725  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A                                 22  2'F3-Exit  F7-Process'
+     A                                      COLOR(BLU)
+     A            DMSG          70A  O 23  2COLOR(WHT)
+     A          R DATASFL                   SFL
+     A*%%TS  SD  20261104  072420  MICHAWDA    REL-V7R4M0  5770-WDS
+     A  40                                  SFLNXTCHG
+     A            DOP            1   I  8  4
+     A            DID            2S 0O  8 13
+     A            DNAME         25A  O  8 31
+     A          R DATACTL                   SFLCTL(DATASFL)
+     A*%%TS  SD  20261104  054725  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A  30                                  SFLDSP
+     A  31                                  SFLDSPCTL
+     A  32                                  SFLCLR
+     A  33                                  SFLEND(*MORE)
+     A                                      SFLSIZ(9999)
+     A                                      SFLPAG(0005)
+     A                                  5  3'2-Edit    5-Select   4-Delete'
+     A                                      COLOR(BLU)
+     A                                  7  4'Opt      TeacherId         Teacher-
+     A                                      Name'

@@ -1,0 +1,21 @@
+        CREATE TABLE MISMLC/STUMSTSM
+        (
+            SMSTUID   DECIMAL(3,0),
+            SMSTUNAM  CHAR(25),
+            SMGRADE   DECIMAL(2,0),
+            SMSTUCTY   CHAR(25),
+            SMPHONNO  DECIMAL(10,0)
+        )RCDFMT SMREC;
+
+        LABEL ON TABLE STUMSTSM
+            IS 'STUDENT MASTER';
+
+        LABEL ON COLUMN STUMSTSM
+        (
+            SMSTUID   IS 'STUDENT ID',
+            SMSTUNAM  IS 'STUDENT NAME',
+            SMGRADE   IS 'STUDENT GRADE',
+            SMSTUCTY   IS 'STUDENT CITY',
+            SMPHONNO  IS 'PHONE NUMBER'
+        );
+

@@ -1,0 +1,45 @@
+     A*%%TS  SD  20261005  090532  MICHAWDA    REL-V7R4M0  5770-WDS
+     A*
+     A*%%EC
+     A                                      DSPSIZ(24 80 *DS3)
+     A                                      PRINT
+     A                                      INDARA
+     A                                      CF03(03)
+     A                                      CF05(05)
+     A                                      CF12(12)
+     A          R STUSFL                    SFL
+     A*%%TS  SD  20260921  224857  MICHAWDA    REL-V7R4M0  5770-WDS
+     A            DSTUID         3S 0O  6  2
+     A            DSTUNM        25A  O  6  7
+     A            DSTUAD         2S 0O  6 34
+     A            DSTUGR        25A  O  6 38
+     A            DSTUPH        10S 0O  6 65
+     A          R STUSFLCTL                 SFLCTL(STUSFL)
+     A*%%TS  SD  20260921  224857  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A  93                                  SFLDSP
+     A  92                                  SFLDSPCTL
+     A  91                                  SFLCLR
+     A  90                                  SFLEND(*MORE)
+     A                                      SFLSIZ(0500)
+     A                                      SFLPAG(0010)
+     A                                  1  2USER
+     A                                  1 35'STUDENT INFO'
+     A                                      COLOR(WHT)
+     A                                  1 66DATE
+     A                                      EDTCDE(Y)
+     A                                  2 66TIME
+     A                                  4  2'STU ID'
+     A                                  4 10'STU NAME'
+     A                                  4 32'GRADE'
+     A                                  4 42'CITY'
+     A                                  4 65'PHONE NO'
+     A                                  5  2'-----------------------------------
+     A                                      ------------------------------------
+     A                                      -----'
+     A                                      COLOR(WHT)
+     A          R FOOTER
+     A*%%TS  SD  20260921  224857  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                 22  2'F3-Exit   F5-Refresh'
+     A                                      COLOR(WHT)
+     A            DERRMSG       70A  O 24  2COLOR(WHT)

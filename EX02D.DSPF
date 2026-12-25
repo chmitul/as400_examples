@@ -1,0 +1,21 @@
+     A*%%TS  SD  20261026  223223  MICHAWDA    REL-V7R4M0  5770-WDS
+     A*%%EC
+     A                                      DSPSIZ(24 80 *DS3)
+     A                                      CA03(03 'Exit')
+     A          R EX02R
+     A*%%TS  SD  20261026  223223  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                  1 27'Read Teacher data from File'
+     A                                      COLOR(RED)
+     A                                  1 65'Date:'
+     A                                  1 71DATE
+     A                                      EDTCDE(Y)
+     A                                  2 65'Time:'
+     A                                  2 71TIME
+     A                                  8  6'Teacher Id . . . . . :'
+     A                                      COLOR(WHT)
+     A                                 10  6'Teacher Name . . . . :'
+     A                                      COLOR(WHT)
+     A            DID            2S 0O  8 31
+     A            DNAME         25A  O 10 31
+     A                                 22  3'F3-Exit'
+     A                                      COLOR(BLU)

@@ -1,0 +1,26 @@
+     A*%%TS  SD  20261028  041439  MICHAWDA    REL-V7R4M0  5770-WDS
+     A*%%EC
+     A                                      DSPSIZ(24 80 *DS3)
+     A                                      CF03(03)
+     A          R HEADR
+     A*%%TS  SD  20261028  030957  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                  1 33'Teacher Details'
+     A                                      COLOR(RED)
+     A                                  1 63'Date:'
+     A                                  1 69DATE
+     A                                      EDTCDE(Y)
+     A                                  2 63'Time:'
+     A                                  2 69TIME
+     A          R DATAR
+     A*%%TS  SD  20261028  034410  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A                                  9 11'Teacher Id . . . . :'
+     A                                 11 11'Teacher Name . . . :'
+     A            DID            2S 0O  9 34
+     A            DNAME         25A  B 11 34
+     A          R FOOTR
+     A*%%TS  SD  20261028  040308  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A                                 22  3'F3-Exit'
+     A                                      COLOR(BLU)
+     A            DERROR        60A  O 23  3COLOR(WHT)

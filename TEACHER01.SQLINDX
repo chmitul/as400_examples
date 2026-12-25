@@ -1,0 +1,12 @@
+--  *****************************************************************
+--
+--TAG-NAMEFORMAT:
+--*SQL
+
+--
+--TAG-SQLINDEX:
+CREATE INDEX TEACHER01
+  ON TEACHER(TEACHID) ;
+
+LABEL ON INDEX TEACHER01
+  IS 'K TEACHID';

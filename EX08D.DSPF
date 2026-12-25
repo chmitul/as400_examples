@@ -1,0 +1,39 @@
+     A*%%TS  SD  20261104  021252  MICHAWDA    REL-V7R4M0  5770-WDS
+     A*%%EC
+     A                                      DSPSIZ(24 80 *DS3)
+     A                                      CF03(03 'exit')
+     A                                      CF07(07 'update')
+     A          R HEADR
+     A*%%TS  SD  20261103  054445  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                  1 27'Teacher inline edit program'
+     A                                      COLOR(YLW)
+     A                                  1 67'Date:'
+     A                                  1 73DATE
+     A                                      EDTCDE(Y)
+     A                                  2 67'Time:'
+     A                                  2 73TIME
+     A          R FOOTR
+     A*%%TS  SD  20261103  073201  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A                                 22  3'F3-Exit  F7-Update'
+     A                                      COLOR(BLU)
+     A            DMSG          75A  O 23  3COLOR(WHT)
+     A          R DATASFL                   SFL
+     A*%%TS  SD  20261103  055053  MICHAWDA    REL-V7R4M0  5770-WDS
+     A            DID            2  0B  8  7
+     A            DNAME         25   B  8 26
+     A          R DATACTL                   SFLCTL(DATASFL)
+     A*%%TS  SD  20261103  091212  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A  30                                  SFLDSP
+     A  31                                  SFLDSPCTL
+     A  32                                  SFLCLR
+     A  33                                  SFLEND(*MORE)
+     A                                      SFLSIZ(9999)
+     A                                      SFLPAG(0005)
+
+     A            RRN            4  0H
+     A                                  7  6'Teacher Id '
+     A                                      COLOR(WHT)
+     A                                  7 26'Teacher Name'
+     A                                      COLOR(WHT)

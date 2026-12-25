@@ -1,0 +1,36 @@
+     A*%%TS  SD  20261110  211919  MICHAWDA    REL-V7R4M0  5770-WDS
+     A*%%EC
+     A                                      DSPSIZ(24 80 *DS3)
+     A                                      CA03(03 'Exit')
+     A                                      CF07(07 'Execute')
+     A          R HEADR
+     A*%%TS  SD  20261110  211919  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A                                  1 26'Teacher Search/Filter Example'
+     A                                      COLOR(RED)
+     A          R FOOTR
+     A*%%TS  SD  20261105  090514  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A                                 22  3'F3-Exit   F7-Execute'
+     A                                      COLOR(BLU)
+     A            DMSG          65   O 23  3COLOR(WHT)
+     A          R DATASFL                   SFL
+     A*%%TS  SD  20261105  094228  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      SFLNXTCHG
+     A            DOPT           1   I  9  4
+     A            DID            2  0O  9 14
+     A            DNAME         25   O  9 29
+     A          R DATACTL                   SFLCTL(DATASFL)
+     A*%%TS  SD  20261105  094228  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      SFLSIZ(9999)
+     A                                      SFLPAG(0005)
+     A                                      OVERLAY
+     A  30                                  SFLDSP
+     A  31                                  SFLDSPCTL
+     A  32                                  SFLCLR
+     A  33                                  SFLEND(*MORE)
+     A                                  8  4'Opt'
+     A                                  8 13'Teacher Id'
+     A                                  8 29'Teacher Name'
+     A                                  6  2'Search By : '
+     A            DSEARCH       25   I  6 17

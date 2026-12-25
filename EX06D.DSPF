@@ -1,0 +1,39 @@
+     A*%%TS  SD  20261031  045445  MICHAWDA    REL-V7R4M0  5770-WDS
+     A*%%EC
+     A                                      DSPSIZ(24 80 *DS3)
+     A                                      CA03(03 'exit')
+     A          R HEADR
+     A*%%TS  SD  20261031  045445  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A                                  1 29'Teacher Subfile details'
+     A                                      COLOR(RED)
+     A                                      DSPATR(HI)
+     A                                  1 66'Date:'
+     A                                  1 72DATE
+     A                                      EDTCDE(Y)
+     A                                  2 66'Time:'
+     A                                  2 72TIME
+     A          R FOOTR
+     A*%%TS  SD  20261029  065332  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A                                 22  3'F3-Exit'
+     A                                      COLOR(BLU)
+     A            DMSG          65   O 23  3COLOR(WHT)
+     A          R DATAR                     SFL
+     A*%%TS  SD  20261031  044638  MICHAWDA    REL-V7R4M0  5770-WDS
+     A            DID            2S 0O  8  4
+     A            DNAME         25A  O  8 23
+     A          R DATACTL                   SFLCTL(DATAR)
+     A*%%TS  SD  20261031  004912  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A  30                                  SFLDSP
+     A  31                                  SFLDSPCTL
+     A  32                                  SFLCLR
+     A  33                                  SFLEND(*MORE)
+     A                                      SFLSIZ(9999)
+     A                                      SFLPAG(0005)
+     A                                  7  4'Teacher Id'
+     A                                      COLOR(WHT)
+     A                                  7 23'Teacher Name'
+     A                                      DSPATR(HI)
+     A                                      COLOR(WHT)

@@ -1,0 +1,36 @@
+     A*%%TS  SD  20261005  090553  MICHAWDA    REL-V7R4M0  5770-WDS
+     A*%%EC
+     A                                      DSPSIZ(24 80 *DS3)
+     A                                      INDARA
+     A                                      CA03(03 'Exit')
+     A                                      CA12(12 'Cancel')
+     A          R TEACHSFL                  SFL
+     A*%%TS  SD  20261005  073749  MICHAWDA    REL-V7R4M0  5770-WDS
+     A            DTID           2  0O  6  6
+     A            DTNAME        25   O  6 13
+     A          R TEASFLCTL                 SFLCTL(TEACHSFL)
+     A*%%TS  SD  20261005  073749  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A  30                                  SFLDSP
+     A  31                                  SFLDSPCTL
+     A  32                                  SFLCLR
+     A  33                                  SFLEND(*MORE)
+     A                                      SFLSIZ(9999)
+     A                                      SFLPAG(0005)
+     A                                  5  6'Id'
+     A                                  5 13'Teacher Name'
+     A          R HEADER
+     A*%%TS  SD  20261005  073749  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A                                  1  2USER
+     A                                  1 31'TEACHER INFORMATION'
+     A                                      DSPATR(UL)
+     A                                      COLOR(WHT)
+     A                                  1 69DATE
+     A                                      EDTCDE(Y)
+     A                                  2 69TIME
+     A          R FOOTER
+     A*%%TS  SD  20261005  081633  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A                                 22  3'F3-Exit'
+     A            OTEMSG        50A  O 24  3

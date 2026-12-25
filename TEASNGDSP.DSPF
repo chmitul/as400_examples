@@ -1,0 +1,33 @@
+     A*%%TS  SD  20261005  100002  MICHAWDA    REL-V7R4M0  5770-WDS
+     A*%%EC
+     A                                      DSPSIZ(24 80 *DS3)
+     A                                      INDARA
+     A                                      CA03(03 'exit')
+     A                                      CA07(07 'pageup')
+     A                                      CA08(08 'pagedown')
+     A          R SNGSFL                    SFL
+     A*%%TS  SD  20261005  100002  MICHAWDA    REL-V7R4M0  5770-WDS
+     A            DTID           2S 0O  7  9
+     A            DTNAME        25A  O  7 18
+     A          R SNGSFLCTL                 SFLCTL(SNGSFL)
+     A*%%TS  SD  20261005  095415  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A  30                                  SFLDSP
+     A  31                                  SFLDSPCTL
+     A  32                                  SFLCLR
+     A  33                                  SFLEND(*MORE)
+     A                                      SFLSIZ(0005)
+     A                                      SFLPAG(0005)
+     A                                  1  2USER
+     A                                  1 31'Teacher Information'
+     A                                  1 71DATE
+     A                                      EDTCDE(Y)
+     A                                  2 71TIME
+     A                                  6  9'Id'
+     A                                  6 18'Teacher Name'
+     A          R FOOTER
+     A*%%TS  SD  20261005  095415  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A                                 21  3'F3-Exit'
+     A                                 21 13'F7-PageUp'
+     A                                 21 25'F8-PageDown'

@@ -1,0 +1,15 @@
+
+         CREATE TABLE MISMLC/TEACHER
+         (
+             TEACHID   DECIMAL(2,0),
+             TEACHNAM  CHAR(25)
+         )RCDFMT TRREC;
+
+
+
+
+
+
+
+
+

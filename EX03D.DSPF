@@ -1,0 +1,29 @@
+     A*%%TS  SD  20261026  232313  MICHAWDA    REL-V7R4M0  5770-WDS
+     A*%%EC
+     A                                      DSPSIZ(24 80 *DS3)
+     A                                      CA03(03 'exit')
+     A                                      CA12(12 'cancel/Previous')
+     A          R HEADR
+     A*%%TS  SD  20261026  230650  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                  1 28'Teacher Management System'
+     A                                      COLOR(RED)
+     A                                  1 66'Date:'
+     A                                  1 72DATE
+     A                                      EDTCDE(Y)
+     A                                  2 66'Time:'
+     A                                  2 72TIME
+     A          R DATAR
+     A*%%TS  SD  20261026  230650  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A                                  9  3'Teacher Id . . . . :'
+     A                                 11  3'Teacher Name . . . :'
+     A            DID            2  0O  9 26
+     A            DNAME         25   O 11 26
+     A          R FOOTR
+     A*%%TS  SD  20261026  230650  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A                                 22  3'F3-Exit'
+     A                                      COLOR(BLU)
+     A                                 22 66'F12-Previous'
+     A                                      COLOR(BLU)
+     A            DERR          40   O 23  3COLOR(WHT)

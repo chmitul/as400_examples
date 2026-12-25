@@ -1,0 +1,36 @@
+     A*%%TS  SD  20261102  095438  MICHAWDA    REL-V7R4M0  5770-WDS
+     A*%%EC
+     A                                      DSPSIZ(24 80 *DS3)
+     A                                      CA03(03 'exit')
+     A                                      CA04(04 'pageDown')
+     A                                      CA05(05 'pageup')
+     A          R HEADR
+     A*%%TS  SD  20261102  094705  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                  1 27'Single Page Teacher Subfile'
+     A                                      COLOR(YLW)
+     A                                  1 66'Date:'
+     A                                  1 72DATE
+     A                                      EDTCDE(Y)
+     A                                  2 66'Time:'
+     A                                  2 72TIME
+     A          R DATASFL                   SFL
+     A*%%TS  SD  20261102  094946  MICHAWDA    REL-V7R4M0  5770-WDS
+     A            DNAME         25   O  9 25
+     A            DID            2  0O  9  3
+     A          R DATACTL                   SFLCTL(DATASFL)
+     A*%%TS  SD  20261102  095148  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A  30                                  SFLDSP
+     A  31                                  SFLDSPCTL
+     A  32                                  SFLCLR
+     A  33                                  SFLEND(*MORE)
+     A                                      SFLSIZ(0004)
+     A                                      SFLPAG(0004)
+     A                                  8  3'Teacher Id '
+     A                                  8 25'Teacher Name'
+     A          R FOOTR
+     A*%%TS  SD  20261102  094946  MICHAWDA    REL-V7R4M0  5770-WDS
+     A                                      OVERLAY
+     A                                 22  2'F3-Exit   F4-Page Down  F5-Page Up'
+     A                                      COLOR(BLU)
+     A            DMSG          70A  O 23  2COLOR(WHT)
